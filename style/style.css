@@ -85,3 +85,32 @@ margin-bottom:0px;
   background-position: bottom right;
   align-items: center;
 }
+
+.bannerImg .ProfilePic{
+    width:500px;
+}
+/* main section relatade style */
+/* About Related style */
+main{
+  max-width:1140px;
+  margin:0 auto;
+}
+.aboutSection{
+  background-color:#FFF8F3;
+  text-align: center;
+  margin-top: 120px;
+}
+.sectionTitle{
+ color: #181818;
+ font-size: 35px; 
+ padding:130px 150px 0px 150px;
+}
+.sectionDiscription{
+ color: #757575;
+ font-size: 18px;
+ padding:30px 130px 30px 130px ;
+}
+.aboutInfo-container{
+  display: flex;
+  justify-content: space-around;
+  padding-bottom: 130px;
