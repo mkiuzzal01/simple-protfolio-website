@@ -123,3 +123,20 @@ main{
 /* What do Section */
 .whatDo-Section{
   text-align: center;
+}
+/* card-Section */
+.Card-Container{
+  display: flex;
+  justify-content: space-around;
+}
+.card{
+  width:270;
+  height:380;
+  padding:35px;
+  gap:20px;
+ 
+}
+.card-discription{
+  color: #757575;
+  font-size: 16px; 
+}
