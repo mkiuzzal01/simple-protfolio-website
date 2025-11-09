@@ -154,3 +154,11 @@ header {
   background-repeat: no-repeat;
   background-position: 24px center;
 }
+
+nav {
+  padding-top: 24px;
+}
+
+nav li a:hover {
+  color: #fd6e0a;
+}
