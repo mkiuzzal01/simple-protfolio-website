@@ -169,3 +169,20 @@ nav li a:hover {
   flex-wrap: wrap;
   gap: 16px;
 }
+
+.primary_Button,
+.Secondary_Button {
+  display: inline-block;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.primary_Button:hover,
+.Secondary_Button:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.Secondary_Button {
+  background-color: transparent;
+}
