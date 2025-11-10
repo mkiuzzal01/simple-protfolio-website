@@ -162,3 +162,10 @@ nav {
 nav li a:hover {
   color: #fd6e0a;
 }
+
+.banner-button {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
