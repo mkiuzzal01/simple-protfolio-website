@@ -186,3 +186,18 @@ nav li a:hover {
 .Secondary_Button {
   background-color: transparent;
 }
+
+.Card-Container {
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 250px;
+  min-height: 320px;
+  height: auto;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
