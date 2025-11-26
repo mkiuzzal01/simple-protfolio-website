@@ -216,3 +216,22 @@ nav li a:hover {
   font-size: 18px;
   color: #181818;
 }
+
+.resumeSection {
+  margin-top: 80px;
+}
+
+.resumeSection .sectionTitle {
+  text-align: center;
+  padding: 20px 0 48px;
+}
+
+.resumeContainer {
+  display: flex;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+.resumeColumn {
+  flex: 1;
+}
