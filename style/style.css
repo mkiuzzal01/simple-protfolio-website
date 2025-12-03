@@ -235,3 +235,30 @@ nav li a:hover {
 .resumeColumn {
   flex: 1;
 }
+
+.resumeColTitle {
+  font-size: 24px;
+  color: #474747;
+  margin-bottom: 20px;
+}
+
+.resumeItem {
+  padding: 16px 0;
+}
+
+.resumeItem h4 {
+  font-size: 20px;
+  color: #474747;
+  margin-bottom: 6px;
+}
+
+.resumeItem h5 {
+  font-size: 15px;
+  color: #757575;
+  margin-bottom: 10px;
+}
+
+.resumeItem p {
+  color: #757575;
+  line-height: 1.6;
+}
