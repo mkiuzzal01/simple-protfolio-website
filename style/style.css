@@ -291,3 +291,27 @@ nav li a:hover {
   display: flex;
   gap: 18px;
 }
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contactForm input,
+.contactForm textarea {
+  padding: 14px 18px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #fd6e0a;
+  outline-offset: 2px;
+}
