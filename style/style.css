@@ -315,3 +315,35 @@ textarea:focus-visible {
   outline: 2px solid #fd6e0a;
   outline-offset: 2px;
 }
+
+@media screen and (max-width: 992px) {
+  nav {
+    margin: 0 32px;
+  }
+  .banner {
+    flex-direction: column;
+    padding: 32px;
+    text-align: center;
+  }
+  .banner-button {
+    justify-content: center;
+  }
+  .bannerImg .ProfilePic {
+    width: 340px;
+    margin-top: 24px;
+  }
+  .sectionTitle,
+  .sectionDiscription {
+    padding: 40px 24px 16px;
+  }
+  .aboutInfo-container {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 48px;
+  }
+  .resumeContainer,
+  .footerSection {
+    flex-direction: column;
+    padding: 48px 24px;
+  }
+}
