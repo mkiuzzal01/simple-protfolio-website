@@ -347,3 +347,17 @@ textarea:focus-visible {
     padding: 48px 24px;
   }
 }
+
+@media screen and (max-width: 640px) {
+  nav {
+    flex-direction: column;
+    gap: 16px;
+    margin: 0 16px;
+  }
+  .bannerTitle {
+    font-size: 46px;
+  }
+  .Greeting {
+    font-size: 28px;
+  }
+}
